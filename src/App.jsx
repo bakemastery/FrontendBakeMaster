@@ -3,6 +3,7 @@ import { Edit3 } from 'lucide-react';
 
 // Import Data
 import { initialConfig } from './data/initialConfig';
+import { Helmet, HelmetProvider } from 'react-helmet-async';
 
 // Import Shared & Layout
 import { ConfigDrawer } from './components/shared/ConfigDrawer';
