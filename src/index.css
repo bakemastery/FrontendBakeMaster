@@ -1,0 +1,8 @@
+
+@import "tailwindcss";
+
+/* Add standard background and text color handling */
+body {
+  margin: 0;
+  padding: 0;
+}
